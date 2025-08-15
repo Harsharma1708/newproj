@@ -1,0 +1,15 @@
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#62;">
+<circle id="Ellipse" cx="22.7803" cy="22.7197" r="22.2197" fill="url(#paint0_linear_53_2346)"/>
+<path id="Vector" d="M20.8753 28.4334L25.9541 22.7197L20.8753 17.0061" stroke="white" stroke-width="1.2697" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_53_2346" x1="0.560547" y1="22.7197" x2="45" y2="22.7197" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5E5E"/>
+<stop offset="0.25" stop-color="#FF7C47"/>
+<stop offset="0.5" stop-color="#FF9B2F"/>
+<stop offset="0.75" stop-color="#FFB918"/>
+<stop offset="1" stop-color="#FFD700"/>
+</linearGradient>
+</defs>
+</svg>
